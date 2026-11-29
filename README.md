@@ -47,4 +47,5 @@ The code stays simple on purpose — here's what to set up before going live: Th
 
 ## Further reading
 
+- [Scheduled Import Health Check Endpoint Metrics and Logging for Quiet Production Alerts](docs/scheduled-import-health-check-endpoint-metrics-an-1e7gf4.md)
 - [Node.js Rollbacks: How to Choose API Error Tracking With Event Search](docs/node-js-rollbacks-how-to-choose-api-error-trackin-16eadu.md)
