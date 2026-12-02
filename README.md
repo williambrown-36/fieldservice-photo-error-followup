@@ -45,7 +45,7 @@ The code stays simple on purpose — here's what to set up before going live: Th
 **Fieldservice Photo Error Followup: Observability**
 - **Fieldservice Photo Error Followup:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that share the same key.
 
-## Further reading
+## Common questions
 
-- [Scheduled Import Health Check Endpoint Metrics and Logging for Quiet Production Alerts](docs/scheduled-import-health-check-endpoint-metrics-an-1e7gf4.md)
-- [Node.js Rollbacks: How to Choose API Error Tracking With Event Search](docs/node-js-rollbacks-how-to-choose-api-error-trackin-16eadu.md)
+**Why is there no client library in the dependencies?**  
+One is not needed: `errors.capture` is a single HTTPS call inside `infrai.py`, and `python3` is the only tooling involved. For a field service error tracking example that is the entire dependency story.
