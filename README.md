@@ -49,3 +49,7 @@ The code stays simple on purpose — here's what to set up before going live: Th
 
 **Why is there no client library in the dependencies?**  
 One is not needed: `errors.capture` is a single HTTPS call inside `infrai.py`, and `python3` is the only tooling involved. For a field service error tracking example that is the entire dependency story.
+
+## Further reading
+
+- [Lightweight Backend Error Capture API for Notification Exception Tracking Explained](docs/lightweight-backend-error-capture-api-for-notific-1unb53.md)
